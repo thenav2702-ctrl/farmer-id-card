@@ -1,0 +1,6 @@
+{
+  "name": "Farmer Card Designer",
+  "description": "Personal reference Farmer Information Card generator from Farmer Registry PDF files with live preview, PVC layout, PDF/PNG export, and print features.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
